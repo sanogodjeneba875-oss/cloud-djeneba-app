@@ -4,7 +4,7 @@ const app = express();
 const PORT = process.env.PORT || 3000; 
   
 app.get('/', (req, res) => { 
-  res.send(` 
+  res.send(`
     <html><body style='font-family:Arial;max-width:600px;margin:50px auto'> 
       <h1>Cloud Computing M1 MIAGE</h1> 
       <h2>Informations de l'environnement PaaS</h2> 
@@ -14,7 +14,12 @@ app.get('/', (req, res) => {
         <tr><td><b>Port</b></td><td>${PORT}</td></tr> 
         <tr><td><b>Node version</b></td><td>${process.version}</td></tr> 
         <tr><td><b>Platform</b></td><td>${process.platform}</td></tr> 
-        <tr><td><b>Heure serveur</b></td><td>${new 
+        <tr><td><b>Heure serveur</b></td><td>${new Date() . toISOString() } </td>
+             </tr>
+             <tr>
+             <td><b>Votre nom</b></td>
+             <td>Djeneba Sanogo M1 MIAGE </td>
+             </tr>
 Date().toISOString()}</td></tr> 
       </table> 
       <p><i>Deploye sur Render.com (PaaS)</i></p> 
