@@ -13,12 +13,12 @@ app.get('/', (req, res) => {
 'local'}</td></tr> 
         <tr><td><b>Port</b></td><td>${PORT}</td></tr> 
         <tr><td><b>Node version</b></td><td>${process.version}</td></tr> 
-        <tr><td><b>Platform</b></td><td>${process.platform}</td></tr> 
-        <tr><td><b>Heure serveur</b></td><td>${new Date() . toISOString() } </td>
+        <tr><td><b>Platform</b></td><td>${process.platform}</td></tr> a
              </tr>
              <tr>
              <td><b>Votre nom</b></td>
              <td>Djeneba Sanogo M1 MIAGE </td>
+              <tr><td><b>Heure serveur</b></td><td>${new Date() . toISOString() } </td>
              </tr>
 Date().toISOString()}</td></tr> 
       </table> 
